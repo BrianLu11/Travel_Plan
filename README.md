@@ -8,6 +8,7 @@
 
 | 目的地 | 日期 | 人數 | 行程 |
 | --- | --- | --- | --- |
+| 🎄 東京魔法聖誕夜 | 2026/12/5（六） | 待確認 | [哈利波特影城・六本木賞燈](https://brianlu11.github.io/Travel_Plan/tokyo-christmas/) |
 | 🍁 京都紅葉-茶葉之旅 | 2026/11/20–24 | 5 天 4 夜 | [逐小時互動行程](https://brianlu11.github.io/Travel_Plan/kyoto-autumn-tea/) |
 | 🎆 土浦全國花火競技大會 | 2026/11/7（六） | 東京／筑波旅伴 | [花火、壽司、管制地圖與交通](https://brianlu11.github.io/Travel_Plan/tsuchiura-hanabi/) |
 | 🇯🇵 東京・上野（Ueno） | 2026/10/25（日） | 6 人 | [開啟互動行程](https://brianlu11.github.io/Travel_Plan/ueno-trip/) |
@@ -43,20 +44,23 @@
 
 - 透過 Google 登入，受邀旅伴共同記帳；每趟旅行使用獨立帳本。
 - 預設平均分攤，也能自訂每人的實際消費金額，並提供結算轉帳建議與 CSV 匯出。
-- [上野帳本](https://brianlu11.github.io/Travel_Plan/expense-tracker/?trip=ueno-2026) / [秩父・長瀞帳本](https://brianlu11.github.io/Travel_Plan/expense-tracker/?trip=chichibu-kawagoe-2026) / [土浦花火帳本](https://brianlu11.github.io/Travel_Plan/expense-tracker/?trip=tsuchiura-hanabi-2026)
+- [東京聖誕帳本](https://brianlu11.github.io/Travel_Plan/expense-tracker/?trip=tokyo-christmas-2026) / [上野帳本](https://brianlu11.github.io/Travel_Plan/expense-tracker/?trip=ueno-2026) / [秩父・長瀞帳本](https://brianlu11.github.io/Travel_Plan/expense-tracker/?trip=chichibu-kawagoe-2026) / [土浦花火帳本](https://brianlu11.github.io/Travel_Plan/expense-tracker/?trip=tsuchiura-hanabi-2026)
 - [Firebase 設定與安全規則](expense-tracker/README.md)。帳目儲存在 Firestore，請勿把私人帳目提交至公開 GitHub。
 
 ## 📸 共享相簿（Travel Gallery）
 
-- [上野共享相簿](https://brianlu11.github.io/Travel_Plan/photo-gallery/?trip=ueno-2026) / [秩父・長瀞共享相簿](https://brianlu11.github.io/Travel_Plan/photo-gallery/?trip=chichibu-kawagoe-2026) / [土浦花火共享相簿](https://brianlu11.github.io/Travel_Plan/photo-gallery/?trip=tsuchiura-hanabi-2026)
+- [東京聖誕相簿](https://brianlu11.github.io/Travel_Plan/photo-gallery/?trip=tokyo-christmas-2026) / [上野共享相簿](https://brianlu11.github.io/Travel_Plan/photo-gallery/?trip=ueno-2026) / [秩父・長瀞共享相簿](https://brianlu11.github.io/Travel_Plan/photo-gallery/?trip=chichibu-kawagoe-2026) / [土浦花火共享相簿](https://brianlu11.github.io/Travel_Plan/photo-gallery/?trip=tsuchiura-hanabi-2026)
 - 使用同一組 Firebase Google 登入及旅行成員邀請。照片放在 Cloud Storage，照片索引放在 Firestore；詳細部署步驟見 [photo-gallery/README.md](photo-gallery/README.md)。
 - **相簿需完成 Blaze、Storage Bucket、Firestore 與 Storage 規則及 CORS 設定才能實際使用。** 土浦另需在 Firebase 建立 `trips/tsuchiura-hanabi-2026` 與管理者會員文件，網址功能才會有存取權限。
+
+東京聖誕相簿與帳本同樣需由管理者建立 `trips/tokyo-christmas-2026` 與成員權限後才能使用，前端入口不代表後端已開通。
 
 ## 📁 專案結構
 
 ```text
 Travel_Plan/
 ├── index.html           # 所有旅程的入口首頁
+├── tokyo-christmas/    # 2026/12/5 東京魔法聖誕夜
 ├── kyoto-autumn-tea/   # 2026/11/20–24 京都紅葉與茶葉之旅
 ├── tsuchiura-hanabi/    # 2026/11/7 花火與互動管制位置地圖
 ├── README.md

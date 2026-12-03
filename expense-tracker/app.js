@@ -3,6 +3,7 @@ import {calculateLedger, formatMoney, parseAmount, parseShare, equalShares, vali
 
 const tripId = new URLSearchParams(location.search).get("trip") || "";
 const trips = {
+ "tokyo-christmas-2026": {label:"東京魔法聖誕夜 · 2026/12/5",path:"../tokyo-christmas/"},
  "ueno-2026": {label:"上野六人旅 · 2026/10/25",path:"../ueno-trip/"},
  "chichibu-kawagoe-2026": {label:"秩父・長瀞 · 2026/10/30–11/1",path:"../chichibu-kawagoe/"},
  "tsuchiura-hanabi-2026": {label:"土浦花火大會 · 2026/11/7",path:"../tsuchiura-hanabi/"},
