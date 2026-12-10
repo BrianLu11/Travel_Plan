@@ -8,6 +8,7 @@
 
 | 目的地 | 日期 | 人數 | 行程 |
 | --- | --- | --- | --- |
+| 🎄 東京週末聖誕賞燈 | 2026/12/12（六） | 待確認 | [青之洞窟・澀谷晚餐・目黑川](https://brianlu11.github.io/Travel_Plan/tokyo-1212/) |
 | 🎄 東京魔法聖誕夜 | 2026/12/5（六） | 待確認 | [哈利波特影城・六本木賞燈](https://brianlu11.github.io/Travel_Plan/tokyo-christmas/) |
 | 🍁 京都紅葉-茶葉之旅 | 2026/11/20–24 | 5 天 4 夜 | [逐小時互動行程](https://brianlu11.github.io/Travel_Plan/kyoto-autumn-tea/) |
 | 🎆 土浦全國花火競技大會 | 2026/11/7（六） | 東京／筑波旅伴 | [花火、壽司、管制地圖與交通](https://brianlu11.github.io/Travel_Plan/tsuchiura-hanabi/) |
