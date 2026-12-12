@@ -6,24 +6,44 @@ const days = [
   {
     "date": "2026-12-12",
     "tab": "Sat 12/12",
-    "title": "Blue Cave → Shibuya dinner → Meguro River",
-    "note": "Evening-only trip. Both illuminations are free, 17:00–22:00. Dinner in Shibuya; shoes shopping before 17:00 is independent.",
+    "title": "Omotesando → Blue Cave → Shibuya dinner → Meguro River",
+    "note": "Meet 16:30 at the stone lantern by Omotesando Station, walk the Omotesando illumination avenue first, then on to the Blue Cave. Illuminations are free until 22:00. Dinner in Shibuya; shoe shopping beforehand is independent.",
     "events": [
       [
-        "17:00",
-        "17:15",
-        "🚶 Shibuya Koen-dori",
-        "Suggested meeting point: Shibuya PARCO. Walk toward Yoyogi Park.",
-        "free",
-        "渋谷PARCO 東京"
+        "16:30",
+        "16:40",
+        "🏮 Meet at the stone lantern, Omotesando Station",
+        "The stone lantern (ishidoro) by Omotesando Station, near the Omotesando crossing: a historic landmark, easy to spot. Meet here.",
+        "event",
+        "石燈籠 表参道"
       ],
       [
-        "17:15",
+        "16:40",
+        "17:10",
+        "✨ Omotesando illumination avenue",
+        "Walk the zelkova avenue toward Harajuku: about 1 km of golden lights on both sides, with time for photos.",
+        "night",
+        "表参道 東京",
+        null,
+        "https://s3-ap-northeast-1.amazonaws.com/thegate/2020/11/06/11/41/37/omotesando_illumination.jpg"
+      ],
+      [
+        "17:10",
+        "17:25",
+        "🚶 Walk to Yoyogi Park",
+        "Via Jingubashi Bridge to the Yoyogi Park zelkova avenue. Allow time for walking and crowds.",
+        "free",
+        "代々木公園 ケヤキ並木 渋谷"
+      ],
+      [
+        "17:25",
         "18:00",
         "🔵 Blue Cave SHIBUYA",
         "Yoyogi Park zelkova avenue and THE BLUE TREE. Free admission, 17:00–22:00.",
         "night",
-        "代々木公園 ケヤキ並木 渋谷"
+        "代々木公園 ケヤキ並木 渋谷",
+        null,
+        "https://tabibei.com/wp-content/uploads/2025/11/sibuya-aonodoukutsu.jpg"
       ],
       [
         "18:00",
@@ -39,7 +59,9 @@ const days = [
         "🍽️ Dinner in Shibuya",
         "Koen-dori, PARCO or near Shibuya Station: set meals, ramen or Japanese food. ¥1,500–2,500 per person. Restaurant and group size TBD; no reservation.",
         "meal",
-        "渋谷PARCO 東京"
+        "渋谷PARCO 東京",
+        null,
+        "https://www.shibuyabunka.com/img/blog/1449642915/1449644599.jpg"
       ],
       [
         "19:15",
@@ -63,7 +85,9 @@ const days = [
         "🌸 Gotanda waterfront & Ripple Installation",
         "Gotanda Fureai Waterfront Plaza, 2-9 Higashi-Gotanda. Pink winter cherry lights and interactive Ripple Installation (scheduled through Dec 31).",
         "night",
-        "五反田ふれあい水辺広場 品川区"
+        "五反田ふれあい水辺広場 品川区",
+        null,
+        "https://shinagawa-kanko.or.jp/wp-content/uploads/2022/10/5c134fb621ad53eba484fa6bf2d76b85.jpg"
       ],
       [
         "20:10",
@@ -71,7 +95,9 @@ const days = [
         "✨ Meguro River winter cherry lights",
         "Walk along the river toward Onari Bridge and Osaki. Illuminated paths total about 2.2 km across both banks; no need to walk them all. Free, 17:00–22:00.",
         "free",
-        "御成橋 目黒川 品川区"
+        "御成橋 目黒川 品川区",
+        null,
+        "https://event-checker.info/wp-content/uploads/2023/10/minna-no-illumi2311_03-1200x675.jpg"
       ],
       [
         "20:50",
@@ -84,7 +110,7 @@ const days = [
     ]
   }
 ];
-const places = {"渋谷PARCO 東京":[35.662,139.6982],"代々木公園 ケヤキ並木 渋谷":[35.6661,139.6981],"JR 渋谷駅 東京":[35.6589,139.7012],"JR 五反田駅 東京":[35.626,139.7238],"五反田ふれあい水辺広場 品川区":[35.6241,139.726],"御成橋 目黒川 品川区":[35.622,139.7288],"JR 大崎駅 東京":[35.6198,139.7284]};
+const places = {"石燈籠 表参道":[35.6653,139.7121],"表参道 東京":[35.6674,139.7085],"渋谷PARCO 東京":[35.662,139.6982],"代々木公園 ケヤキ並木 渋谷":[35.6661,139.6981],"JR 渋谷駅 東京":[35.6589,139.7012],"JR 五反田駅 東京":[35.626,139.7238],"五反田ふれあい水辺広場 品川区":[35.6241,139.726],"御成橋 目黒川 品川区":[35.622,139.7288],"JR 大崎駅 東京":[35.6198,139.7284]};
 const checklist = [["Check weather and event notices","Confirm rain and event status before departure."],["Warm layers, umbrella and power bank","Outdoor evening trip."],["Confirm dinner group size","No reservation yet."],["Transit IC card and return trains","Check live timetable."]];
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -123,7 +149,7 @@ function renderTabs(active) {
 }
 
 function renderEvent(d, e, leg, now) {
-  const [from, to, title, desc, kind, place, flag] = e;
+  const [from, to, title, desc, kind, place, flag, img] = e;
   const isNow = now >= `${d.date} ${from}` && now < `${d.date} ${to}`;
   const nav = place && leg.prev && !same(place, leg.prev)
     ? link(dirUrl(place, leg.prev, legMode(kind, leg.prev, place)), '🧭 Previous → here', 'map alt') : '';
@@ -131,6 +157,7 @@ function renderEvent(d, e, leg, now) {
     <div class="ev-time"><b>${esc(from)}</b><span>${esc(to)}</span>
       ${leg.no ? `<button type="button" class="stop" data-stop="${leg.no}" aria-label="Show route for stop ${leg.no}">${leg.no}</button>` : ''}</div>
     <div class="ev-body">
+      ${img ? `<img class="ev-img" src="${esc(img)}" alt="${esc(title)}" loading="lazy">` : ''}
       <div class="ev-head"><h3>${esc(title)}</h3><span class="tag">${esc(kindLabel[kind] || '')}</span></div>
       <p>${esc(desc)}</p>
       ${flag ? `<p class="flag">⚠ ${esc(flag)}</p>` : ''}

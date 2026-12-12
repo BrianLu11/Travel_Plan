@@ -6,24 +6,44 @@ const days = [
   {
     "date": "2026-12-12",
     "tab": "12/12 六",
-    "title": "青之洞窟 → 澀谷晚餐 → 目黑川",
-    "note": "17:00 開始；兩處免費點燈至22:00。晚餐在澀谷，白天雪靴購物自行安排。",
+    "title": "表參道 → 青之洞窟 → 澀谷晚餐 → 目黑川",
+    "note": "16:30 表參道站旁石燈籠集合，先看表參道燈飾大道，再步行往青之洞窟。點燈免費至22:00。晚餐在澀谷，白天雪靴購物自行安排。",
     "events": [
       [
-        "17:00",
-        "17:15",
-        "🚶 澀谷公園通",
-        "渋谷公園通り（しぶやこうえんどおり）：建議從渋谷PARCO附近集合，沿公園通往代代木公園。",
-        "free",
-        "渋谷PARCO 東京"
+        "16:30",
+        "16:40",
+        "🏮 表參道站旁・石燈籠集合",
+        "石燈籠（いしどうろう）：表參道站旁、表參道交差點附近的歷史地標，認這顆石燈籠集合，不會站錯角落。",
+        "event",
+        "石燈籠 表参道"
       ],
       [
-        "17:15",
+        "16:40",
+        "17:10",
+        "✨ 表參道燈飾大道",
+        "表参道（おもてさんどう）櫸木大道點燈：沿大道往原宿方向慢慢走，兩側金色燈海約1公里，邊走邊拍。",
+        "night",
+        "表参道 東京",
+        null,
+        "https://s3-ap-northeast-1.amazonaws.com/thegate/2020/11/06/11/41/37/omotesando_illumination.jpg"
+      ],
+      [
+        "17:10",
+        "17:25",
+        "🚶 往代代木公園",
+        "經神宮橋（じんぐうばし）往代代木公園ケヤキ並木，預留步行及人潮時間。",
+        "free",
+        "代々木公園 ケヤキ並木 渋谷"
+      ],
+      [
+        "17:25",
         "18:00",
         "🔵 青之洞窟",
         "青の洞窟（あおのどうくつ）：代々木公園ケヤキ並木（よよぎこうえん），2026 新增 THE BLUE TREE。免費，17:00–22:00。",
         "night",
-        "代々木公園 ケヤキ並木 渋谷"
+        "代々木公園 ケヤキ並木 渋谷",
+        null,
+        "https://tabibei.com/wp-content/uploads/2025/11/sibuya-aonodoukutsu.jpg"
       ],
       [
         "18:00",
@@ -39,7 +59,9 @@ const days = [
         "🍽️ 澀谷晚餐",
         "公園通、PARCO 或澀谷站周邊，定食、拉麵、日式料理皆可。¥1,500–2,500／人。餐廳、集合出口及人數待確認，未訂位。",
         "meal",
-        "渋谷PARCO 東京"
+        "渋谷PARCO 東京",
+        null,
+        "https://www.shibuyabunka.com/img/blog/1449642915/1449644599.jpg"
       ],
       [
         "19:15",
@@ -63,7 +85,9 @@ const days = [
         "🌸 五反田親水廣場・光之漣漪",
         "五反田ふれあい水辺広場（ごたんだふれあいみずべひろば），東五反田2-9。粉紅冬季櫻花、互動藝術ひかりの波紋（預定至12/31）。",
         "night",
-        "五反田ふれあい水辺広場 品川区"
+        "五反田ふれあい水辺広場 品川区",
+        null,
+        "https://shinagawa-kanko.or.jp/wp-content/uploads/2022/10/5c134fb621ad53eba484fa6bf2d76b85.jpg"
       ],
       [
         "20:10",
@@ -71,7 +95,9 @@ const days = [
         "✨ 目黑川冬季櫻花",
         "目黒川（めぐろがわ）沿岸經御成橋（おなりばし）往大崎散步。兩岸點燈總長約2.2 km，無需走完，免費，17:00–22:00。",
         "free",
-        "御成橋 目黒川 品川区"
+        "御成橋 目黒川 品川区",
+        null,
+        "https://event-checker.info/wp-content/uploads/2023/10/minna-no-illumi2311_03-1200x675.jpg"
       ],
       [
         "20:50",
@@ -84,7 +110,7 @@ const days = [
     ]
   }
 ];
-const places = {"渋谷PARCO 東京":[35.662,139.6982],"代々木公園 ケヤキ並木 渋谷":[35.6661,139.6981],"JR 渋谷駅 東京":[35.6589,139.7012],"JR 五反田駅 東京":[35.626,139.7238],"五反田ふれあい水辺広場 品川区":[35.6241,139.726],"御成橋 目黒川 品川区":[35.622,139.7288],"JR 大崎駅 東京":[35.6198,139.7284]};
+const places = {"石燈籠 表参道":[35.6653,139.7121],"表参道 東京":[35.6674,139.7085],"渋谷PARCO 東京":[35.662,139.6982],"代々木公園 ケヤキ並木 渋谷":[35.6661,139.6981],"JR 渋谷駅 東京":[35.6589,139.7012],"JR 五反田駅 東京":[35.626,139.7238],"五反田ふれあい水辺広場 品川区":[35.6241,139.726],"御成橋 目黒川 品川区":[35.622,139.7288],"JR 大崎駅 東京":[35.6198,139.7284]};
 const checklist = [["查天氣及活動公告","出門前確認降雨及點燈"],["保暖衣物、折傘、行動電源","晚間戶外活動"],["確認晚餐人數","尚未訂位"],["交通IC卡及回程班次","依當日查詢"]];
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -123,7 +149,7 @@ function renderTabs(active) {
 }
 
 function renderEvent(d, e, leg, now) {
-  const [from, to, title, desc, kind, place, flag] = e;
+  const [from, to, title, desc, kind, place, flag, img] = e;
   const isNow = now >= `${d.date} ${from}` && now < `${d.date} ${to}`;
   const nav = place && leg.prev && !same(place, leg.prev)
     ? link(dirUrl(place, leg.prev, legMode(kind, leg.prev, place)), '🧭 上一站 → 這站', 'map alt') : '';
@@ -131,6 +157,7 @@ function renderEvent(d, e, leg, now) {
     <div class="ev-time"><b>${esc(from)}</b><span>${esc(to)}</span>
       ${leg.no ? `<button type="button" class="stop" data-stop="${leg.no}" aria-label="在地圖上看第 ${leg.no} 站所在路段">${leg.no}</button>` : ''}</div>
     <div class="ev-body">
+      ${img ? `<img class="ev-img" src="${esc(img)}" alt="${esc(title)}" loading="lazy">` : ''}
       <div class="ev-head"><h3>${esc(title)}</h3><span class="tag">${esc(kindLabel[kind] || '')}</span></div>
       <p>${esc(desc)}</p>
       ${flag ? `<p class="flag">⚠ ${esc(flag)}</p>` : ''}
