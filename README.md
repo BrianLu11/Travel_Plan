@@ -8,6 +8,7 @@
 
 | 目的地 | 日期 | 人數 | 行程 |
 | --- | --- | --- | --- |
+| 🎄 東京日比谷・台場聖誕夜 | 2026/12/19（六） | 待確認 | [16:00 東京中城日比谷入口集合，日比谷復仇者聯盟聖誕樹、台場音樂煙火、濱離宮 teamLab 夜間展（需事先購票）](https://brianlu11.github.io/Travel_Plan/tokyo-1219/) |
 | 🎄 東京週末聖誕賞燈 | 2026/12/12（六） | 待確認 | [青之洞窟・澀谷晚餐・目黑川](https://brianlu11.github.io/Travel_Plan/tokyo-1212/) |
 | 🎄 東京魔法聖誕夜 | 2026/12/5（六） | 待確認 | [哈利波特影城・六本木賞燈](https://brianlu11.github.io/Travel_Plan/tokyo-christmas/) |
 | 🍁 京都紅葉-茶葉之旅 | 2026/11/20–24 | 5 天 4 夜 | [逐小時互動行程](https://brianlu11.github.io/Travel_Plan/kyoto-autumn-tea/) |
